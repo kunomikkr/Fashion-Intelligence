@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+data/
+runs/
+.env
+.vscode/
+runs_fp/

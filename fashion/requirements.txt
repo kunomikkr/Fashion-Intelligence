@@ -1,4 +1,10 @@
-torch==2.6.0
-torchvision==0.21.0
-Pillow>=10.2,<13
+torch==2.7.1
+torchvision==0.22.1
 numpy>=1.26,<3
+Pillow>=10.2,<13
+streamlit>=1.45,<2
+transformers==4.52.4
+scikit-learn>=1.5,<2
+matplotlib>=3.9,<4
+ijson>=3.3
+pycocotools>=2.0.10

@@ -1,0 +1,21 @@
+{
+  "train": [
+    "a4f5fb64550c38bb60c8f0d5e8d245b1.jpg",
+    "502d45a19b1a789a18f3603450b625b7.jpg",
+    "f2ef59d3b70a52153e4186d23174385e.jpg",
+    "67f4da157fd6e14ba336455cd1d265b4.jpg",
+    "77d81b96827b1a74000b19015475530b.jpg",
+    "1b1b5528c4906182199c847137167f99.jpg",
+    "fdd0daec3624d1d7acf8048484a7efe2.jpg",
+    "75c29707b476affc019e47e8ae582ee9.jpg",
+    "aee9d230b2b0b7d27cba2ee39fc96281.jpg",
+    "5f4c3deee3db9e0d14da076c956d6f4d.jpg"
+  ],
+  "validation": [
+    "856299572eafa93c80b15e6587779553.jpg",
+    "15b762ffae2204c3554787051c72670a.jpg",
+    "28772cc5485a105f5bf8bfafedfc66b6.jpg",
+    "26168da8556dab9641084df526c39ced.jpg",
+    "3c8169ca77a76890f83af2cc72ec4f24.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "device": "cuda",
+  "side": 640,
+  "epochs": 6,
+  "train": 6000,
+  "val": 300,
+  "seed": 42,
+  "counts": {
+    "top, t-shirt, sweatshirt": 2278,
+    "shorts": 475,
+    "dress": 2065,
+    "skirt": 733,
+    "pants": 1763,
+    "coat": 501,
+    "shirt, blouse": 908,
+    "sweater": 301,
+    "jacket": 1119,
+    "jumpsuit": 200,
+    "cardigan": 230,
+    "cape": 32,
+    "vest": 161
+  }
+}

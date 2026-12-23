@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+data/
+runs/
+.env
+.vscode/
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Temporary experiment files
+val_candidates/
+runs_v2_check/
+
+# Model weights
+*.ckpt
+*.onnx
+
+# Cache
+.cache/
